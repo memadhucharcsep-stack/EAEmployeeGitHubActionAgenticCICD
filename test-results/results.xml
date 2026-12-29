@@ -1,5 +1,5 @@
-<testsuites id="" name="" tests="15" failures="0" skipped="15" errors="0" time="0.042701000000000024">
-<testsuite name="api.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testsuites id="" name="" tests="15" failures="0" skipped="15" errors="0" time="0.30843000000000004">
+<testsuite name="api.spec.ts" timestamp="2026-12-29T11:18:29.110Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
 <testcase name="TR-API employee API contract › missing and incorrect API keys return 401" classname="api.spec.ts">
 <skipped>
 </skipped>
@@ -17,7 +17,7 @@
 </skipped>
 </testcase>
 </testsuite>
-<testsuite name="employee-crud.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testsuite name="employee-crud.spec.ts" timestamp="2026-12-29T11:18:29.110Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
 <testcase name="TR-CREATE / TR-DUP / TR-EDIT / TR-DEL employee lifecycle › administrator creates a valid employee with onboarding selections" classname="employee-crud.spec.ts">
 <properties>
 <property name="serial" value="">
@@ -51,7 +51,7 @@
 </skipped>
 </testcase>
 </testsuite>
-<testsuite name="employee-features.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testsuite name="employee-features.spec.ts" timestamp="2026-12-29T11:18:29.110Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
 <testcase name="TR-LIST / TR-PF / TR-DASH / TR-EXP feature coverage › employee directory filters combine by name, email and grade" classname="employee-features.spec.ts">
 <skipped>
 </skipped>
@@ -69,7 +69,7 @@
 </skipped>
 </testcase>
 </testsuite>
-<testsuite name="smoke.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="3" failures="0" skipped="3" time="0" errors="0">
+<testsuite name="smoke.spec.ts" timestamp="2026-12-29T11:18:29.110Z" hostname="chromium" tests="3" failures="0" skipped="3" time="0" errors="0">
 <testcase name="TR-NAV / TR-AUTH smoke coverage › public navigation exposes the documented pages" classname="smoke.spec.ts">
 <skipped>
 </skipped>
