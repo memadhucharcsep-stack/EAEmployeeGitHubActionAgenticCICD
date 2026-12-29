@@ -1,0 +1,20 @@
+{
+  "name": "eaemployee-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright Test automation framework for EAEmployee",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test tests/smoke.spec.ts",
+    "report": "playwright show-report playwright-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2"
+  }
+}

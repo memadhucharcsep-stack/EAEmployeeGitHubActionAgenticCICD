@@ -1,0 +1,86 @@
+<testsuites id="" name="" tests="15" failures="0" skipped="15" errors="0" time="0.042701000000000024">
+<testsuite name="api.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testcase name="TR-API employee API contract › missing and incorrect API keys return 401" classname="api.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-API employee API contract › valid API key returns a paginated employee envelope" classname="api.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-API employee API contract › page and pageSize are normalized" classname="api.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-API employee API contract › unknown employee id returns 404 with an error payload" classname="api.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="employee-crud.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testcase name="TR-CREATE / TR-DUP / TR-EDIT / TR-DEL employee lifecycle › administrator creates a valid employee with onboarding selections" classname="employee-crud.spec.ts">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-CREATE / TR-DUP / TR-EDIT / TR-DEL employee lifecycle › duplicate email is rejected without creating a second employee" classname="employee-crud.spec.ts">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-CREATE / TR-DUP / TR-EDIT / TR-DEL employee lifecycle › administrator edits the employee and retains the updated record" classname="employee-crud.spec.ts">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-CREATE / TR-DUP / TR-EDIT / TR-DEL employee lifecycle › administrator confirms deletion" classname="employee-crud.spec.ts">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="employee-features.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testcase name="TR-LIST / TR-PF / TR-DASH / TR-EXP feature coverage › employee directory filters combine by name, email and grade" classname="employee-features.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-LIST / TR-PF / TR-DASH / TR-EXP feature coverage › dashboard exposes workforce KPIs and distributions" classname="employee-features.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-LIST / TR-PF / TR-DASH / TR-EXP feature coverage › authenticated details directory exposes PF and company contribution actions" classname="employee-features.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-LIST / TR-PF / TR-DASH / TR-EXP feature coverage › CSV and Excel exports are downloadable from the employee directory" classname="employee-features.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="smoke.spec.ts" timestamp="2026-12-28T16:41:02.700Z" hostname="chromium" tests="3" failures="0" skipped="3" time="0" errors="0">
+<testcase name="TR-NAV / TR-AUTH smoke coverage › public navigation exposes the documented pages" classname="smoke.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-NAV / TR-AUTH smoke coverage › invalid administrator login shows a generic error" classname="smoke.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TR-NAV / TR-AUTH smoke coverage › administrator can sign in and sign out" classname="smoke.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
